@@ -2,6 +2,9 @@
 
 AI cinematic product reels from one photo.
 
+## Sample
+- Luxury perfume reel: https://www.tiktok.com/@emt9114/video/7723714390653996289
+
 ## Services
 - Luxury product reels
 - Moral and rescue story animation
