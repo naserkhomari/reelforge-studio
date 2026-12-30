@@ -2,13 +2,30 @@
 
 AI cinematic product reels from one photo.
 
-## Sample
+## Samples
 - Luxury perfume reel: https://www.tiktok.com/@emt9114/video/7723714390653996289
+- Moral story animation: https://www.tiktok.com/@emt9114/video/7724022289204841729
 
 ## Services
 - Luxury product reels
 - Moral and rescue story animation
 - Captions ready to publish
+
+## How it works
+1. Send one clear photo of your product and your shop name.
+2. Tell me the style you want (for example: luxury, dark, or bright) and any text that must appear.
+3. I create the cinematic reel and a ready-to-publish caption.
+4. You review the final video before publishing it on TikTok, Instagram Reels, or X.
+
+## FAQ
+**What do you need from me?**
+One clear product photo, your brand or shop name, and the offer or message you want in the caption.
+
+**Can you make a reel without filming the product?**
+Yes. The scenes are built with AI from your photo, so no camera shoot is needed.
+
+**What should I send for a story animation?**
+A short outline of the story and the message you want viewers to take away.
 
 ## Pricing
 - First reel: $50 USDT
