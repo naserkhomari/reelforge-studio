@@ -17,6 +17,13 @@ AI cinematic product reels from one photo.
 3. I create the cinematic reel and a ready-to-publish caption.
 4. You review the final video before publishing it on TikTok, Instagram Reels, or X.
 
+## Before you order
+For the cleanest result, please send:
+- One sharp, well-lit product photo with no watermark and no other products in the frame
+- The exact spelling of your brand or shop name, as it should appear on screen
+- The price or offer for the caption, if you want one included
+- One sample reel whose style you like, if you have a specific look in mind
+
 ## FAQ
 **What do you need from me?**
 One clear product photo, your brand or shop name, and the offer or message you want in the caption.
