@@ -11,6 +11,12 @@ AI cinematic product reels from one photo.
 - Moral and rescue story animation
 - Captions ready to publish
 
+## What you receive
+- One finished vertical video, ready to post as a TikTok, Instagram Reel, or X video
+- A ready-to-publish caption written for the reel
+- Your brand or shop name shown on screen exactly as you spell it
+- A cinematic look built from your photo - no filming, no studio, no product shipping
+
 ## How it works
 1. Send one clear photo of your product and your shop name.
 2. Tell me the style you want (for example: luxury, dark, or bright) and any text that must appear.
